@@ -1,0 +1,16 @@
+2026-04-16 23:24:18 | INFO     | bot.orders | Placing MARKET BUY | BTCUSDT | qty=0.01
+2026-04-16 23:24:18 | DEBUG    | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776362058011}
+2026-04-16 23:24:30 | ERROR    | bot.client | Network connection failed.
+2026-04-16 23:24:30 | ERROR    | cli | Network error: Cannot connect to Binance Testnet. Check your internet connection.
+2026-04-16 23:24:30 | INFO     | bot.orders | Placing LIMIT SELL | ETHUSDT | qty=0.1 | price=2000.0
+2026-04-16 23:24:30 | DEBUG    | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 2000.0, 'timeInForce': 'GTC', 'timestamp': 1776362070525}
+2026-04-16 23:24:42 | ERROR    | bot.client | Network connection failed.
+2026-04-16 23:24:42 | ERROR    | cli | Network error: Cannot connect to Binance Testnet. Check your internet connection.
+2026-04-16 23:29:04 | INFO     | bot.orders | Placing MARKET BUY | BTCUSDT | qty=0.01
+2026-04-16 23:29:04 | DEBUG    | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776362344227}
+2026-04-16 23:29:05 | DEBUG    | bot.client | Response [401]: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-16 23:29:05 | ERROR    | cli | API error: API Error -2015: Invalid API-key, IP, or permissions for action
+2026-04-16 23:29:06 | INFO     | bot.orders | Placing LIMIT SELL | ETHUSDT | qty=0.1 | price=2000.0
+2026-04-16 23:29:06 | DEBUG    | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 2000.0, 'timeInForce': 'GTC', 'timestamp': 1776362346128}
+2026-04-16 23:29:07 | DEBUG    | bot.client | Response [401]: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-16 23:29:07 | ERROR    | cli | API error: API Error -2015: Invalid API-key, IP, or permissions for action
